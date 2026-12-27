@@ -59,7 +59,7 @@ enviar.disabled=true;aviso.textContent=t.vv;const c=new AbortController(),q=setT
 try{await fetch(FORM+'formResponse',{method:'POST',mode:'no-cors',body:dados(),signal:c.signal});aviso.textContent=t.ok;carta.reset()}
 catch{aviso.textContent=t.er;abrir.href=FORM+'viewform?usp=pp_url&'+dados();abrir.hidden=false}
 clearTimeout(q);enviar.disabled=false};
-const usar=l=>{document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[l][e.dataset.t]);
+const usar=l=>{document.documentElement.lang=l;document.querySelectorAll('[data-n=SorTom]').forEach(e=>e.href='https://12tons.github.io/12tons/?lang='+l+(e.dataset.a==='i'?'#instalar':''));document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[l][e.dataset.t]);
 document.querySelectorAll('.btn').forEach(e=>e.setAttribute('aria-label',T[l][e.dataset.a]+' '+e.dataset.n));
 aviso.textContent='';abrir.hidden=true;
 document.querySelector('meta[name=description]').content=T[l].s;
